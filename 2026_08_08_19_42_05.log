@@ -1,0 +1,26 @@
+[2026-08-08 19:42:06,945] 97 werkzeug - WARNING -  * Debugger is active!
+[2026-08-08 19:42:06,948] 97 werkzeug - INFO -  * Debugger PIN: 823-592-843
+[2026-08-08 19:47:53,498] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:47:53] "GET / HTTP/1.1" 200 -
+[2026-08-08 19:47:53,581] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:47:53] "GET /static/styles.css HTTP/1.1" 200 -
+[2026-08-08 19:47:53,599] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:47:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-08-08 19:48:50,155] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:48:50] "GET / HTTP/1.1" 200 -
+[2026-08-08 19:48:50,162] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:48:50] "GET /static/styles.css HTTP/1.1" 200 -
+[2026-08-08 19:48:50,418] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:48:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-08-08 19:50:26,781] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:50:26] "GET / HTTP/1.1" 200 -
+[2026-08-08 19:50:26,787] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:50:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2026-08-08 19:51:17,666] 75 root - INFO - Dataframe Gathered
+[2026-08-08 19:51:17,666] 37 root - INFO - Exception Occured in load_object function utils
+[2026-08-08 19:51:17,668] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:51:17] "POST / HTTP/1.1" 200 -
+[2026-08-08 19:51:41,103] 75 root - INFO - Dataframe Gathered
+[2026-08-08 19:51:41,103] 37 root - INFO - Exception Occured in load_object function utils
+[2026-08-08 19:51:41,103] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:51:41] "POST / HTTP/1.1" 200 -
+[2026-08-08 19:54:23,187] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:54:23] "GET / HTTP/1.1" 200 -
+[2026-08-08 19:54:26,193] 75 root - INFO - Dataframe Gathered
+[2026-08-08 19:54:26,193] 37 root - INFO - Exception Occured in load_object function utils
+[2026-08-08 19:54:26,194] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 19:54:26] "POST / HTTP/1.1" 200 -
+[2026-08-08 20:00:25,790] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 20:00:25] "GET / HTTP/1.1" 200 -
+[2026-08-08 20:00:25,825] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 20:00:25] "GET /static/styles.css HTTP/1.1" 200 -
+[2026-08-08 20:00:25,847] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 20:00:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-08-08 20:03:53,251] 75 root - INFO - Dataframe Gathered
+[2026-08-08 20:03:53,251] 37 root - INFO - Exception Occured in load_object function utils
+[2026-08-08 20:03:53,253] 97 werkzeug - INFO - 127.0.0.1 - - [08/Aug/2026 20:03:53] "POST / HTTP/1.1" 200 -
